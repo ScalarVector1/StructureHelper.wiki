@@ -15,6 +15,6 @@ To use the structure wand:
 
 
 
-## Why/When should I use this over a [Multistructure Wand]()?
+## Why/When should I use this over a [Multistructure Wand](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Multistructure-Wand)?
 
 * When you want to generate a single, unique structure with no variations 
