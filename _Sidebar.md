@@ -4,4 +4,6 @@
 
 [Building Tips](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Building-Tips)
 
-[Have a problem? Feature request? Make an issue!](https://github.com/TotallyNotAScalie/StructureHelper/issues)
+[Have a problem? 
+Feature request? 
+Make an issue!](https://github.com/TotallyNotAScalie/StructureHelper/issues)
