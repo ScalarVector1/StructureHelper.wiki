@@ -1,1 +1,7 @@
-Welcome to the StructureHelper wiki! This wiki will contain up-to-date documentation on the usage of StructureHelper and it's various features. You can navigate the below links to learn more about the library.
+Welcome to the StructureHelper wiki! This wiki will contain up-to-date documentation on the usage of StructureHelper and it's various features.
+
+StructureHelper is a simple tool which allows mod creators to build world generation structures in-game and save them to external files, as opposed to manually encoding them into their source code, usually to the detriment of readability and organization. The nature of structures being saved to external files also allows for better organization, sharing, and editing/replacement of structures. The mod can also be used as a sort of world-editor allowing you to easily copy/paste sections of your world around.
+
+The mod contains a number of features which give you a large amount of control over the structures you create and save, such as [null tiles/walls](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Null-Tiles-and-Null-Walls) and [multistructures](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Multistructure-Wand). These allow you to create complex generation with significantly less complex code.
+
+You can navigate the links to the side to learn more about the library.
