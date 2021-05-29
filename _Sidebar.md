@@ -1,8 +1,7 @@
-**Structure Helper/Scalie's Structurizer**
+# **Structure Helper/Scalie's Structurizer**
  
 ![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/icon.png) 
 
-***
 [Getting Started](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Getting-Started)
 
 [Building Tips](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Building-Tips)
