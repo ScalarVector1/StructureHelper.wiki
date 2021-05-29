@@ -6,6 +6,6 @@ Next, use your item-spawning method of choice to give yourself either a [Structu
 
 After this, locate the generated file (It should be in C:/Users/USERNAME/MyGames/Terraria/ModLoader/SavedStructures by default) and copy or move it to your mod's source directory.
 
-Next add this mod as a reference to your own, either by virtue of including the DLL directly in your source folder or using TModLoader's mod dependency system. You can find more information about this [Here](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content).
+Next add this mod as a reference to your own, either by virtue of including the DLL directly in your source folder or using TModLoader's mod dependency system. You can find more information about this [here](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content).
 
 Finally, call the appropriate generation method from ``StructureHelper.Generator`` for the file type you want to generate from, and pass the appropriate parameters. Every method here is documented in the code, and [here]() additionally.
