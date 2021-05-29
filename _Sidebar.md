@@ -2,6 +2,8 @@
  
 ![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/icon.png) 
 
+[Home](https://github.com/TotallyNotAScalie/StructureHelper/wiki)
+
 [Getting Started](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Getting-Started)
 
 [Building Tips](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Building-Tips)
