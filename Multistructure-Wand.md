@@ -5,7 +5,7 @@ The multistructure wand is one of two primary tools of the mod. It allows you to
 
 
 ## Usage
-To use the structure wand:
+To use the multistructure wand:
 
 * First left-click the top-left corner of the area you wish to save. A small diamond-shaped indicator will preview where this will be, and an identical green indicator will appear where you set it.
 
