@@ -1,4 +1,4 @@
- ![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/icon.png)
+ ![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/icon.png) **Structure Helper/Scalie's Structurizer**
 
 ***
 [Getting Started](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Getting-Started)
