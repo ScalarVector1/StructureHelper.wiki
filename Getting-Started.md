@@ -2,7 +2,7 @@ To start using StructureHelper, you'll first need to install the library. you ca
 
 After installation you can enter any world and create your desired structure or structures in-game however you like. For more in-depth information and tips see [Building Tips](), [Null Tiles](), and [Tile Entities]()
 
-Next, use your item-spawning method of choice to give yourself either a [Structure Wand]() or [Multistructure Wand]() and use it to save your structure. (see the respective pages for usage and more information about which is right for your application). 
+Next, use your item-spawning method of choice to give yourself either a [Structure Wand](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Structure-Wand) or [Multistructure Wand](https://github.com/TotallyNotAScalie/StructureHelper/wiki/Multistructure-Wand) and use it to save your structure. (see the respective pages for usage and more information about which is right for your application). 
 
 After this, locate the generated file (It should be in C:/Users/USERNAME/MyGames/Terraria/ModLoader/SavedStructures by default) and copy or move it to your mod's source directory.
 
