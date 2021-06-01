@@ -29,9 +29,11 @@ The chest wand can be a bit confusing at first, but this guide will hopefully al
      All items will have the ability to configure a "minimum" and "maximum" quantity, when an item is placed from any rule it will be placed in an amount randomly selected between these values. To generate a constant amount of an item, simply set both to the same value.
 
      Items in a "Guaranteed" or "Chance" rule can be moved up/down in the order by clicking on the arrows to the left of the icon
+
      ![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/WikiPics/noWeight.png)
 
      Items in a "Pool" or "Pool + Chance" rule can have their "weight" configured, higher weighted items appear more frequently from the pool
+
      ![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/WikiPics/Weight.png)
 
 * Repeat the above steps until you're satisfied with your rule set. You can add an unlimited number of items to a rule and an unlimited amount of rules to a set, though note that any items that would exceed the chests capacity will be ignored. Also note that items are placed in chests according to the order of rules, you can use the arrows to the left of a rule to re-order your rules as you please.
