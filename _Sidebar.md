@@ -1,4 +1,4 @@
-# **Structure Helper/Scalie's Structurizer**
+# **Structure Helper/Scalar's Structurizer**
  
 ![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/icon.png) 
 
