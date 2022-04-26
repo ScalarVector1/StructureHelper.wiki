@@ -8,4 +8,4 @@ After this, locate the generated file (It should be in C:/Users/USERNAME/MyGames
 
 Next add this mod as a reference to your own, either by virtue of including the DLL directly in your source folder or using TModLoader's mod dependency system. You can find more information about this [here](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content).
 
-Finally, call the appropriate generation method from ``StructureHelper.Generator`` for the file type you want to generate from, and pass the appropriate parameters. Every method here is documented in the code, and [here]() additionally.
+Finally, call the appropriate generation method from ``StructureHelper.Generator`` for the file type you want to generate from, and pass the appropriate parameters. Every method here is documented in the code, and [here](https://github.com/ScalarVector1/StructureHelper/wiki/Generator-Class) additionally.
