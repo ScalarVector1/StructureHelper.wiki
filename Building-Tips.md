@@ -1,6 +1,6 @@
 ## What can I build with?
 
-Pretty much anything! The only known exception to this is items placed into item frames or on mannequins and (currently) chests. Structures with these will generate with them empty/naked. There are future plans for a system to define a set of rules to generate chests, you can find more information about it [here](https://github.com/TotallyNotAScalie/StructureHelper/issues/4).
+Pretty much anything! The only known exception to this is items placed into item frames or on mannequins. Structures with these will generate with them empty/naked.
 
 ## What should I watch out for?
 
