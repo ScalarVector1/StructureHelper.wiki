@@ -89,3 +89,15 @@ The GetMultistructureDimensions method allows you to check the dimensions of a s
 
 
 Returns if the dimensions were able to be grabbed or not.
+
+##IsMultistructure
+`public static bool? IsMultistructure(string path, Mod mod)`
+
+the `IsMultistructure` method allows you to programmatically check if a file is a structure, multistructure, or invalid file.
+
+`string path` The path of the file to check within your mod - this should not include your mod's folder, only the path beyond it.
+
+`Mod mod` An instance of your mod class.
+
+
+Returns `true` if a file is a multistructure, `false` if it is a regular structure, and `null` if it is invalid
