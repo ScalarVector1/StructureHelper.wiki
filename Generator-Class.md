@@ -94,7 +94,7 @@ Returns if the dimensions were able to be grabbed or not.
 
 `public static bool? IsMultistructure(string path, Mod mod)`
 
-the `IsMultistructure` method allows you to programmatically check if a file is a structure, multistructure, or invalid file.
+the IsMultistructure method allows you to programmatically check if a file is a structure, multistructure, or invalid file.
 
 `string path` The path of the file to check within your mod - this should not include your mod's folder, only the path beyond it.
 
