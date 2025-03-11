@@ -1,4 +1,4 @@
-# **Structure Helper/Scalar's Structurizer**
+# **Structure Helper 3.0**
  
 ![icon_workshop](https://github.com/user-attachments/assets/4a858768-b7a5-4f42-870e-cb4cc8380aac)
 
