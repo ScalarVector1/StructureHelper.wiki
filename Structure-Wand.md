@@ -10,11 +10,13 @@ The structure wand is one of two primary tools of the mod. It allows you to easi
 ## Usage
 To use the structure wand:
 
-* first left-click the top-left corner of the area you wish to save. A small diamond-shaped indicator will preview where this will be, and an identical blue indicator will appear where you set it.
+* first left-click one of the corners of your structure. A blue indicator should appear.
 
-* Next left-click the bottom-right corner of the area you wish to save, a red indicator should appear, and the area to be saved will be highlighted.
+* Next left-click the opposite corner of your structure. You should see a red indicator and yellow box appear.
 
-* From here you can then right-click to save the structure to a file, or left-click again to start over.
+* You can click and drag either indicator to adjust the dimensions afterwards.
+
+* From here you can then right-click to open a prompt to name and save the structure to a file, or left-click again to start over.
 
 
 
