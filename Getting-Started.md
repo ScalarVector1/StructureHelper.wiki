@@ -16,4 +16,6 @@ Next add this mod as a reference to your own, ~~either by virtue of including th
 _**(NOTE: Due to an unfortunate tModLoader bug, DLL refferences will not function at the moment. Once this is fixed they'll be back!)**_
 
 # Generate your structure
-Finally, call the appropriate generation method from ``StructureHelper.API.Generator`` for the file type you want to generate from, and pass the appropriate parameters. Every method here is documented in the code, and [here](https://github.com/ScalarVector1/StructureHelper/wiki/MultiStructureGenerator-(3.0)) additionally.
+Finally, call the appropriate generation method from ``StructureHelper.API.Generator`` for the file type you want to generate from, and pass the appropriate parameters. Every method here is documented in the code, and here:
+- https://github.com/ScalarVector1/StructureHelper/wiki/Generator-(3.0)
+- https://github.com/ScalarVector1/StructureHelper/wiki/MultiStructureGenerator-(3.0)
