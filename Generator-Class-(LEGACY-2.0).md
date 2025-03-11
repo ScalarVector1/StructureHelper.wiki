@@ -1,3 +1,5 @@
+Update: As of 3.0 this API can be accessed through StructureHelper.API.LegacyGenerator instead.
+
 The `Generator` class allows you to programmatically generate your saved structures in the game, whenever you want! While normally this would occur during world generation, you're free to use it at any point. A good example of this might be an event similar to meteors, where updates to the world would occur mid-game.
 
 ## GenerateStructure
