@@ -1,6 +1,6 @@
-![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/Items/ChestWand.png)
-
 ## Description
+![ChestWand](https://github.com/user-attachments/assets/bde2132c-a374-445b-ad97-1c8b91b6628b)
+
 The Chest Wand is a special item which allows you to create a set of customizable chest generation rules through an ingame menu, and then attach them to chests you plan to include in structures. When a structure is generated, it will apply the rules set on the chest to decide which items and how many of those items to place in the chest. 
 
 ## Usage
