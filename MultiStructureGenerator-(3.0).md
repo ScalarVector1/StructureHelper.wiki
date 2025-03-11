@@ -21,10 +21,10 @@ Helper to check bounds on a generation call. You can also use this to check the 
 
 ---
 
-### `IsInBound`
+### `IsInBounds`
 
 ```csharp
-public static bool IsInBound(string path, Mod mod, int index, Point16 pos, bool fullPath = false)
+public static bool IsInBounds(string path, Mod mod, int index, Point16 pos, bool fullPath = false)
 ```
 
 #### Summary
