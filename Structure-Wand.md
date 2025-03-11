@@ -1,6 +1,9 @@
- ![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/Items/CopyWand.png)
+
+
 
 ## Description
+![StructureWand](https://github.com/user-attachments/assets/f0ac91d3-cb8e-4574-ab94-28ed4b2aee1d)
+
 The structure wand is one of two primary tools of the mod. It allows you to easily select rectangular selections of the world and then save them to a structure file.
 
 
