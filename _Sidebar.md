@@ -1,6 +1,6 @@
 # **Structure Helper/Scalar's Structurizer**
  
-![](https://github.com/TotallyNotAScalie/StructureHelper/blob/master/icon.png) 
+![icon_workshop](https://github.com/user-attachments/assets/4a858768-b7a5-4f42-870e-cb4cc8380aac)
 
 [Home](https://github.com/TotallyNotAScalie/StructureHelper/wiki)
 
