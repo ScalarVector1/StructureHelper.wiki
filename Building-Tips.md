@@ -1,6 +1,6 @@
 ## What can I build with?
 
-Pretty much anything! The only known exception to this is items placed into item frames or on mannequins. Structures with these will generate with them empty/naked.
+Pretty much anything the game supports!
 
 ## What should I watch out for?
 
