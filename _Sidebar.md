@@ -16,6 +16,8 @@
 
 [MultiStructureGenerator (3.0)](https://github.com/ScalarVector1/StructureHelper/wiki/MultiStructureGenerator-(3.0))
 
+[Saver (3.0)](https://github.com/ScalarVector1/StructureHelper/wiki/Saver-(3.0))
+
 [Generator (LEGACY 2.0)](https://github.com/ScalarVector1/StructureHelper/wiki/Generator-Class-(LEGACY-2.0))
 
 ## In-game tools
