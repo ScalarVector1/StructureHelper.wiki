@@ -11,6 +11,8 @@
 
 [3.0 Porting Guide](https://github.com/ScalarVector1/StructureHelper/wiki/3.0-Porting-Guide)
 
+[Saving custom data (advanced)](https://github.com/ScalarVector1/StructureHelper/wiki/Saving-Custom-Data)
+
 ## API
 [Generator (3.0)](https://github.com/ScalarVector1/StructureHelper/wiki/Generator-(3.0))
 
